@@ -1,12 +1,10 @@
 plugins {
     alias(libs.plugins.android.library)
-    alias(libs.plugins.kotlin.android)
-    alias(libs.plugins.kotlin.parcelize)
 }
 
 android {
     namespace = "com.ads.control"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
         minSdk = 26
@@ -27,9 +25,6 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
-    }
-    kotlinOptions {
-        jvmTarget = "11"
     }
     buildFeatures {
         viewBinding = true
@@ -55,7 +50,6 @@ dependencies {
 
     // Google Play Billing
     implementation(libs.billing)
-    implementation(libs.billing.ktx)
 
     // Tracking SDKs
     implementation(libs.firebase.analytics)
@@ -65,8 +59,10 @@ dependencies {
 
     // UI helpers
     implementation(libs.lottie)
+    implementation(libs.shimmer)
     implementation(libs.gson)
-
+    implementation(libs.multidex)
+    implementation(libs.arrow.core)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)

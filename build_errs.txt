@@ -1,0 +1,34 @@
+> Task :ads:preBuild UP-TO-DATE
+> Task :ads:preDebugBuild UP-TO-DATE
+> Task :ads:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE
+> Task :ads:generateDebugResources UP-TO-DATE
+> Task :ads:packageDebugResources UP-TO-DATE
+> Task :ads:processDebugNavigationResources UP-TO-DATE
+> Task :ads:parseDebugLocalResources UP-TO-DATE
+> Task :ads:dataBindingGenBaseClassesDebug UP-TO-DATE
+> Task :ads:generateDebugRFile UP-TO-DATE
+
+> Task :ads:compileDebugKotlin FAILED
+e: file:///Users/dinhminh/AndroidStudioProjects/TestAzmoduleAds/ads/src/main/java/com/ads/control/event/AzAppsflyer.kt:8:22 Unresolved reference 'adrevenue'.
+e: file:///Users/dinhminh/AndroidStudioProjects/TestAzmoduleAds/ads/src/main/java/com/ads/control/event/AzAppsflyer.kt:9:22 Unresolved reference 'adrevenue'.
+e: file:///Users/dinhminh/AndroidStudioProjects/TestAzmoduleAds/ads/src/main/java/com/ads/control/event/AzAppsflyer.kt:26:32 Unresolved reference 'AppsFlyerAdRevenue'.
+e: file:///Users/dinhminh/AndroidStudioProjects/TestAzmoduleAds/ads/src/main/java/com/ads/control/event/AzAppsflyer.kt:27:9 Unresolved reference 'AppsFlyerAdRevenue'.
+e: file:///Users/dinhminh/AndroidStudioProjects/TestAzmoduleAds/ads/src/main/java/com/ads/control/event/AzAppsflyer.kt:90:13 Unresolved reference 'AppsFlyerAdRevenue'.
+e: file:///Users/dinhminh/AndroidStudioProjects/TestAzmoduleAds/ads/src/main/java/com/ads/control/event/AzAppsflyer.kt:92:17 Unresolved reference 'MediationNetwork'.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':ads:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 2s
+8 actionable tasks: 1 executed, 7 up-to-date
+EXIT=1
